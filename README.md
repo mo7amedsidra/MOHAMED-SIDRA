@@ -5,7 +5,7 @@
 Computer Science Graduate (2023) with 2+ years of telecom field experience on Huawei BSS wireless systems, and hands-on IoT development experience.
 
 📍 Saudi Arabia | Transferable Iqama | Available Immediately  
-📧 mohamedsidra4@gmail.com | 📱 +966 0549461622
+📧 mohamedsidra4@gmail.com | 📱 +966 549461622
 
 ---
 
